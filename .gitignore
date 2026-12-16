@@ -1,0 +1,20 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfplan
+crash.log
+backend.hcl
+
+# Secrets
+.env
+*.pem
+kubeconfig*
+
+# OS / editor
+.DS_Store
+.vscode/
+k8s/aigw/secrets.env
+
+k8s/aigw/*.env
